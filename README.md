@@ -23,7 +23,7 @@ Firmware ini berbasis dari RTAWRT, dibuat untuk menjadikan sebuah stb sebagai pe
 
 ## Special Thanks to
 - [God](https://id.wikipedia.org/wiki/Tuhan)
-- [RTA WRT](https://github.com/rtaserver/RTA-WRT) for based firmware
+- [OPENWRT](https://github.com/openwrt/openwrt) for based firmware
 - [Adguard Team](https://github.com/AdguardTeam/AdGuardHome) For Adguard Home
 
 ## Overviews
